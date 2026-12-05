@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ccarf-study-2026.vercel.app/sitemap.xml
